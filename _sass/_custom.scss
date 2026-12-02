@@ -1,0 +1,349 @@
+/*******************************************************************************
+ * Personal theme: ink navy and forest green, shared with the PDF CV.
+ * Loaded last from assets/css/main.scss so it overrides the al-folio defaults.
+ ******************************************************************************/
+
+:root {
+  --sz-ink: #183b56;
+  --sz-accent: #1f7a5c;
+  --sz-accent-soft: rgba(31, 122, 92, 0.09);
+  --sz-tint: #f3f6f9;
+  --sz-border: rgba(24, 59, 86, 0.12);
+  --sz-heading-font: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Source Han Serif SC", "Noto Serif CJK SC", serif;
+
+  --global-theme-color: var(--sz-ink);
+  --global-hover-color: var(--sz-accent);
+  --global-highlight-color: var(--sz-accent);
+  --global-code-bg-color: rgba(24, 59, 86, 0.05);
+  --global-footer-bg-color: #13283a;
+  --global-footer-text-color: #c9d3dc;
+  --global-footer-link-color: #ffffff;
+}
+
+html[data-theme="dark"] {
+  --sz-ink: #8fb8d8;
+  --sz-accent: #5fcf9f;
+  --sz-accent-soft: rgba(95, 207, 159, 0.1);
+  --sz-tint: #23262b;
+  --sz-border: rgba(255, 255, 255, 0.1);
+
+  --global-theme-color: var(--sz-ink);
+  --global-hover-color: var(--sz-accent);
+  --global-highlight-color: var(--sz-accent);
+  --global-footer-bg-color: #16181c;
+  --global-footer-text-color: #9aa4ad;
+  --global-footer-link-color: #e6e6e6;
+}
+
+/* Headings ------------------------------------------------------------------ */
+.post-header .post-title,
+.post article h2,
+.page-title {
+  font-family: var(--sz-heading-font);
+  letter-spacing: -0.01em;
+}
+
+.post-header .post-title {
+  font-weight: 600;
+  color: var(--sz-ink);
+}
+
+.post-header .desc {
+  font-size: 1.02rem;
+  color: var(--global-text-color-light);
+  letter-spacing: 0.01em;
+}
+
+.post article > h2 {
+  margin-top: 2.6rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  font-size: 1.55rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--sz-border);
+}
+
+.post article > h2 a {
+  color: var(--sz-ink) !important;
+}
+
+.post article > h2::before {
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 0.85em;
+  margin-right: 0.55rem;
+  border-radius: 2px;
+  background: var(--sz-accent);
+  vertical-align: -0.05em;
+}
+
+/* Profile ------------------------------------------------------------------- */
+.profile img {
+  border-radius: 10px !important;
+}
+
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--global-text-color-light);
+  margin-top: 0.6rem;
+}
+
+.profile .more-info p {
+  display: block;
+  margin: 0;
+}
+
+.profile .more-info .profile-name {
+  font-family: var(--sz-heading-font);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--sz-ink);
+  margin-bottom: 0.15rem;
+}
+
+/* Research themes ----------------------------------------------------------- */
+.research-themes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 1.1rem 0 1.4rem;
+}
+
+.research-themes .theme {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--sz-border);
+  border-top: 3px solid var(--sz-accent);
+  border-radius: 8px;
+  background: var(--global-card-bg-color);
+}
+
+.research-themes .theme-title {
+  font-weight: 700;
+  color: var(--sz-ink);
+  margin-bottom: 0.25rem;
+}
+
+.research-themes .theme-body {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--global-text-color-light);
+}
+
+/* Featured project ---------------------------------------------------------- */
+.featured-card {
+  clear: both;
+  margin: 0.4rem 0 1.4rem;
+  border: 1px solid var(--sz-border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--global-card-bg-color);
+  box-shadow: 0 10px 30px -18px rgba(19, 40, 58, 0.45);
+}
+
+.featured-card .featured-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+}
+
+.featured-card .featured-media:hover img {
+  transform: scale(1.012);
+}
+
+.featured-card .featured-body {
+  padding: 1.1rem 1.3rem 1.2rem;
+}
+
+.featured-card .featured-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sz-accent);
+}
+
+.featured-card .featured-title {
+  font-family: var(--sz-heading-font);
+  font-size: 1.32rem;
+  font-weight: 600;
+  margin: 0.3rem 0 0.55rem;
+}
+
+.featured-card .featured-title a {
+  color: var(--sz-ink);
+}
+
+.featured-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+
+.featured-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.featured-links a {
+  display: inline-block;
+  padding: 0.22rem 0.8rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  border: 1px solid var(--sz-ink);
+  border-radius: 999px;
+  color: var(--sz-ink) !important;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
+}
+
+.featured-links a:first-child,
+.featured-links a:hover {
+  background: var(--sz-ink);
+  color: var(--global-bg-color) !important;
+}
+
+/* Availability note --------------------------------------------------------- */
+.availability {
+  margin: 0 0 0.6rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--sz-accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--sz-accent-soft);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+/* News ---------------------------------------------------------------------- */
+.news table th {
+  width: 6.8rem !important;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--sz-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.news table td,
+.news table th {
+  padding-top: 0.42rem !important;
+  padding-bottom: 0.42rem !important;
+  border-bottom: 1px dashed var(--sz-border);
+}
+
+.news-tag {
+  display: inline-block;
+  min-width: 4.6rem;
+  margin-right: 0.45rem;
+  padding: 0.02rem 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  border-radius: 4px;
+  color: var(--sz-accent);
+  background: var(--sz-accent-soft);
+  vertical-align: 0.08em;
+}
+
+/* Publications -------------------------------------------------------------- */
+.publications .abbr abbr.badge {
+  border-radius: 4px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  min-width: 5.6rem;
+}
+
+.publications ol.bibliography li {
+  border-radius: 10px;
+  transition: background-color 0.15s ease;
+}
+
+.publications ol.bibliography li:hover {
+  background-color: var(--sz-tint);
+}
+
+.publications .preview {
+  border-radius: 8px !important;
+  border: 1px solid var(--sz-border);
+}
+
+.publications .title {
+  font-weight: 700 !important;
+  color: var(--sz-ink);
+}
+
+.publications .links a.btn {
+  border-radius: 999px;
+  border-color: var(--sz-border);
+  color: var(--sz-ink) !important;
+}
+
+.publications .links a.btn:hover {
+  border-color: var(--sz-ink);
+  background: var(--sz-ink);
+  color: var(--global-bg-color) !important;
+}
+
+/* Navbar & footer ----------------------------------------------------------- */
+.navbar-brand.title {
+  font-family: var(--sz-heading-font);
+}
+
+.navbar .nav-item.active > .nav-link {
+  color: var(--sz-accent) !important;
+  font-weight: 600;
+}
+
+/* Social -------------------------------------------------------------------- */
+.social .contact-icons {
+  font-size: 2rem !important;
+}
+
+.social .contact-icons a {
+  margin: 0 0.35rem;
+}
+
+.social .contact-note {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
+.social .contact-icons a {
+  color: var(--sz-ink);
+}
+
+.social .contact-icons a:hover {
+  color: var(--sz-accent);
+}
+
+@media (max-width: 992px) {
+  .research-themes {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .research-themes {
+    clear: both;
+  }
+}
+
+/* Visitor globe ------------------------------------------------------------- */
+.visitor-globe {
+  margin-top: 2.6rem;
+  text-align: center;
+}
+
+.visitor-globe h2 {
+  font-family: var(--sz-heading-font);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+}

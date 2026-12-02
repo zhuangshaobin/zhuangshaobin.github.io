@@ -1,9 +1,24 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+# Badge colours for the `abbr` field in _bibliography/papers.bib.
+"CVPR":
+  url: https://cvpr.thecvf.com/
+  color: "#183B56"
+"ICCV":
+  url: https://iccv.thecvf.com/
+  color: "#183B56"
+"ICLR":
+  url: https://iclr.cc/
+  color: "#1F7A5C"
+"ICML":
+  url: https://icml.cc/
+  color: "#1F7A5C"
+"NeurIPS":
+  url: https://neurips.cc/
+  color: "#1F7A5C"
+"AAAI":
+  url: https://aaai.org/
+  color: "#4A5D70"
+"Tech Report":
+  color: "#B4762B"
+"arXiv":
+  url: https://arxiv.org/
+  color: "#8A5A44"

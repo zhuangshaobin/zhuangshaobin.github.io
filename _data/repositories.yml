@@ -1,13 +1,15 @@
-# 展示你的 GitHub 账号全局统计信息（星星数、提交数等）
+# GitHub statistics shown on the repositories page
 github_users:
   - zhuangshaobin
 
-# 仓库卡片描述的最大行数
+# Maximum number of description lines on a repository card
 repo_description_lines_max: 2
 
-# 在下方列出你想在主页展示的重点仓库（网页会自动抓取 star 数和介绍）
+# Featured repositories (stars and descriptions are fetched automatically)
 github_repos:
-  - zhuangshaobin/Video-GPT
+  - WeChatCV/WeGen2
   - zhuangshaobin/WeTok
+  - zhuangshaobin/Video-GPT
   - Vchitect/Vlogger
   - shallowdream204/BitDance
+  - Vchitect/SEINE

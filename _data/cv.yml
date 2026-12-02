@@ -2,7 +2,7 @@ cv:
   name: Shaobin Zhuang
   email: hahahahaha@sjtu.edu.cn
   phone: "(+86) 15260330756"
-  summary: "My research interests include efficient model fine-tuning (TimeStep Master), controllable generation (Get In Video and Vlogger), visual generation pretraining (BitDance and Video-GPT), and unified multimodal large language model (WeGen, WeTok and UniWeTok)."
+  summary: "I build unified multimodal models that understand and create visual content in one network (WeGen2, WeGen, UniWeTok), together with the visual tokenizers and generative pretraining behind them (WeTok, BitDance, Video-GPT), controllable video generation (Get In Video, Vlogger) and efficient adaptation of diffusion models (TimeStep Master)."
 
   sections:
     Education:
@@ -25,13 +25,20 @@ cv:
         summary: "GPA: 3.80/4.00, Rank: 2/91"
 
     Experience:
+      - company: WeChat, Tencent
+        position: Research Scientist Intern
+        logo: /assets/img/logo/tencent.png
+        start_date: May 2026
+        end_date: Present
+        summary: "Pretraining of the WeLM-Image foundation model. Co-first author of WeGen2, an open-source 61B MoE for generation, editing and composition in native pixel space."
+
       - company: TikTok, ByteDance
         position: Research Scientist Intern
         # location: Shanghai, China
         logo: /assets/img/logo/bytedance.png
         start_date: Sep. 2025
-        end_date: Present
-        summary: "Unified Multimodal Large Language Model."
+        end_date: May 2026
+        summary: "Unified multimodal large language models; binary visual tokenizers (UniWeTok, BitDance)."
 
       - company: WeChat, Tencent
         position: Research Scientist Intern
@@ -49,9 +56,8 @@ cv:
         end_date: Jul. 2024
         summary: "Long Video Generation; General Image/Video Generation Model; Image/Video Generation Model Fine-Tuning."
 
-
     Publications:
 
     Service:
-     - label: Conference Reviewer
-       details: "CVPR, ICCV, ECCV, AAAI, ICLR, ICML, NeurIPS, BMVC, SIGGRAPH"
+      - label: Conference Reviewer
+        details: "CVPR, ICCV, ECCV, AAAI, ICLR, ICML, NeurIPS, BMVC, SIGGRAPH"
