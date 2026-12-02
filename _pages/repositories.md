@@ -2,46 +2,34 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Some of my open-source projects and selected contributions.
+description: Open-source code and project pages for the papers above.
 nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
-
-## GitHub users
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
-</div>
-
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
-
----
-
+<div class="repo-grid">
+{% for r in site.data.repositories.featured %}
+  <a class="repo-card" href="{{ r.url }}">
+    <div class="repo-head">
+      <span class="repo-name"><i class="fa-brands fa-github"></i> {{ r.repo }}</span>
+      <span class="repo-stars"><i class="fa-solid fa-star"></i> {{ r.stars }}</span>
+    </div>
+    <div class="repo-desc">{{ r.description }}</div>
+    <div class="repo-meta">
+      <span class="repo-tag">{{ r.tag }}</span>
+      <span class="repo-role">{{ r.role }}</span>
+    </div>
+  </a>
 {% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
 </div>
-{% endif %}
+
+<h2>More</h2>
+
+<ul class="repo-list">
+{% for r in site.data.repositories.others %}
+  <li><a href="{{ r.url }}">{{ r.repo }}</a> — {{ r.description }}</li>
+{% endfor %}
+  <li><a href="https://github.com/{{ site.data.repositories.github_users[0] }}">github.com/{{ site.data.repositories.github_users[0] }}</a> — everything else on GitHub, including the WeGen2 project page.</li>
+</ul>
+
+<p class="repo-note">Star counts are a snapshot from December 2026.</p>

@@ -347,3 +347,94 @@ html[data-theme="dark"] {
   text-transform: uppercase;
   color: var(--global-text-color-light);
 }
+
+/* Repositories page --------------------------------------------------------- */
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+  gap: 0.9rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--sz-border);
+  border-radius: 10px;
+  background: var(--global-card-bg-color);
+  text-decoration: none !important;
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.repo-card:hover {
+  border-color: var(--sz-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -20px rgba(19, 40, 58, 0.6);
+}
+
+.repo-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.repo-name {
+  font-family: var(--sz-heading-font);
+  font-weight: 600;
+  font-size: 1.02rem;
+  color: var(--sz-ink);
+  word-break: break-word;
+}
+
+.repo-stars {
+  flex: none;
+  font-size: 0.82rem;
+  color: var(--sz-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.repo-desc {
+  margin: 0.45rem 0 0.8rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+}
+
+.repo-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.repo-tag {
+  padding: 0.05rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border-radius: 4px;
+  color: var(--sz-accent);
+  background: var(--sz-accent-soft);
+}
+
+.repo-role {
+  font-size: 0.76rem;
+  color: var(--global-text-color-light);
+}
+
+.repo-list {
+  margin-top: 0.6rem;
+  font-size: 0.92rem;
+  line-height: 1.9;
+}
+
+.repo-note {
+  margin-top: 1.6rem;
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+}

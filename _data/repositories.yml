@@ -1,15 +1,58 @@
-# GitHub statistics shown on the repositories page
+# Data for the repositories page. Stars are a snapshot; update them by hand
+# since the page no longer calls github-readme-stats.
 github_users:
   - zhuangshaobin
 
-# Maximum number of description lines on a repository card
-repo_description_lines_max: 2
+featured:
+  - repo: WeChatCV/WeGen2
+    url: https://github.com/WeChatCV/WeGen2
+    description: Unified image generation, editing and multi-reference composition in native pixel space. 61B MoE, about 7B active per generation token.
+    stars: "6"
+    tag: WeChat Vision
+    role: first author
 
-# Featured repositories (stars and descriptions are fetched automatically)
-github_repos:
-  - WeChatCV/WeGen2
-  - zhuangshaobin/WeTok
-  - zhuangshaobin/Video-GPT
-  - Vchitect/Vlogger
-  - shallowdream204/BitDance
-  - Vchitect/SEINE
+  - repo: zhuangshaobin/WeTok
+    url: https://github.com/zhuangshaobin/WeTok
+    description: Discrete visual tokenizer for high-fidelity reconstruction, with the official training and evaluation code.
+    stars: "73"
+    tag: ICLR 2026
+    role: first author
+
+  - repo: zhuangshaobin/Video-GPT
+    url: https://github.com/zhuangshaobin/Video-GPT
+    description: Video generation and understanding through next-clip diffusion.
+    stars: "45"
+    tag: ICLR 2026
+    role: first author
+
+  - repo: shallowdream204/BitDance
+    url: https://github.com/shallowdream204/BitDance
+    description: Scaling autoregressive generative models with binary tokens.
+    stars: "487"
+    tag: Tech Report 2026
+    role: co-first author
+
+  - repo: Vchitect/Vlogger
+    url: https://github.com/Vchitect/Vlogger
+    description: "Make your dream a vlog: LLM-directed planning with long-video generation."
+    stars: "432"
+    tag: CVPR 2024
+    role: first author
+
+  - repo: Vchitect/SEINE
+    url: https://github.com/Vchitect/SEINE
+    description: Short-to-long video diffusion for generative transition and prediction.
+    stars: "967"
+    tag: ICLR 2024
+    role: co-author
+
+others:
+  - repo: zhuangshaobin/GetInVideo-project
+    url: https://github.com/zhuangshaobin/GetInVideo-project
+    description: Project page for Get In Video.
+  - repo: zhuangshaobin/Video-GPT.github.io
+    url: https://github.com/zhuangshaobin/Video-GPT.github.io
+    description: Project page for Video-GPT.
+  - repo: zhuangshaobin/Vlogger.github.io
+    url: https://github.com/zhuangshaobin/Vlogger.github.io
+    description: Project page for Vlogger.
