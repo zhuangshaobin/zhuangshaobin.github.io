@@ -26,7 +26,7 @@ selected_papers: true
 social: true
 ---
 
-I am a third-year Ph.D. candidate at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), advised by Prof. [Yali Wang](https://scholar.google.com/citations?user=hD948dkAAAAJ&hl=zh-CN&oi=ao). I received my B.S. from Xiamen University. I have done research internships at [Shanghai AI Lab](https://www.shlab.org.cn/), **WeChat, Tencent** and **TikTok, ByteDance**. I am currently with WeChat working on pretraining of the WeLM-Image foundation model.
+I am a third-year Ph.D. candidate at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), advised by Prof. [Yali Wang](https://scholar.google.com/citations?user=hD948dkAAAAJ&hl=zh-CN&oi=ao). I received my B.S. from Xiamen University. I have done research internships at [Shanghai AI Lab](https://www.shlab.org.cn/), at **TikTok, ByteDance** through the _Jindouyun Talent Program_ (筋斗云人才计划), and at **WeChat, Tencent** through the _Qingyun Program_ (青云计划). I am currently at WeChat, where I contribute to the **WeLM-Image** foundation model and am the first author of WeGen2.
 
 I build **unified multimodal models** that understand and create visual content in one network. My work spans three connected layers:
 

@@ -26,14 +26,14 @@ cv:
 
     Experience:
       - company: WeChat, Tencent
-        position: Research Scientist Intern
+        position: Research Scientist Intern (Tencent Qingyun Program)
         logo: /assets/img/logo/tencent.png
         start_date: May 2026
         end_date: Present
-        summary: "Pretraining of the WeLM-Image foundation model. Co-first author of WeGen2, an open-source 61B MoE for generation, editing and composition in native pixel space."
+        summary: "Contributor to WeLM-Image, WeChat's image foundation model. First author of WeGen2, an open-source 61B MoE for generation, editing and composition in native pixel space."
 
       - company: TikTok, ByteDance
-        position: Research Scientist Intern
+        position: Research Scientist Intern (ByteDance Jindouyun Talent Program)
         # location: Shanghai, China
         logo: /assets/img/logo/bytedance.png
         start_date: Sep. 2025
