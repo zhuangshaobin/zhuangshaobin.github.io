@@ -8,8 +8,9 @@ featured:
     url: https://github.com/WeChatCV/WeGen2
     description: Unified image generation, editing and multi-reference composition in native pixel space. 61B MoE, about 7B active per generation token.
     stars: "6"
-    tag: WeChat Vision
+    tag: tech report
     role: first author
+    banner: /assets/img/wegen2_banner.jpg
 
   - repo: zhuangshaobin/WeTok
     url: https://github.com/zhuangshaobin/WeTok
